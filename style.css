@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: arial;
+    box-sizing: border-box;
+}
+
+.navbar {
+    padding: 5px 150px 0px 70px;
+    margin-top: 0;
+    background-color: #011111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.nav-logo {
+    height: 70px;
+    width: 180px;
+    margin-left: -5px;
+}
+
+.logo {
+    background-image: url(Netflix-Logo.webp);
+    background-size: 100% 100%;
+    height: 55px;
+    width: 180px;
+    display : block;
+    background-repeat: no-repeat;
+    margin-left: 0;
+    
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.container {
+    align-items: center;
+    padding: 5px 10px;
+    display:flex;
+    gap: 5px;
+    border: 1px solid white;
+    border-radius: 4px;
+}
+
+.lang {
+    color: white;
+    background-color: black;
+    height: 23px;
+    width: 100px;
+    border: none;
+    background: transparent;
+}
+
+.sign {
+    color: white;
+    background-color: red;
+    padding: 5px 10px;
+    border-radius: 4px;
+    margin-left: 0px;
+}
+
+.middlepart {
+    background-image: url(netflix\ image.jpg);
+    height: 500px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
